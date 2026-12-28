@@ -15,9 +15,9 @@ To write a program to find the LU Decomposition of a matrix.
 
 ## Program:
 (i) To find the L and U matrix
-```
-<img width="1042" height="767" alt="Screenshot 2026-10-17 085258" src="https://github.com/user-attachments/assets/4f97c333-14c0-4e1b-882f-b5f67514ece5" />
 
+<img width="1042" height="767" alt="Screenshot 2026-10-17 085258" src="https://github.com/user-attachments/assets/4f97c333-14c0-4e1b-882f-b5f67514ece5" />
+```
 /*
 Program to find the L and U matrix.
 Developed by: Lakshitha M
@@ -25,9 +25,9 @@ RegisterNumber: 26018363
 */
 ```
 (ii) To find the LU Decomposition of a matrix
-```
-<img width="615" height="773" alt="Screenshot 2026-10-17 085435" src="https://github.com/user-attachments/assets/2bf23961-efb7-4582-adfb-079bbbe0f39e" />
 
+<img width="615" height="773" alt="Screenshot 2026-10-17 085435" src="https://github.com/user-attachments/assets/2bf23961-efb7-4582-adfb-079bbbe0f39e" />
+```
 /*
 Program to find the LU Decomposition of a matrix.
 Developed by:Lakshitha M 
